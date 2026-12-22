@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="112 76 285 259" role="img" aria-label="AME Assessoria Médica Especializada">
+  <defs>
+    <linearGradient id="p1" x1="0" y1="103" x2="0" y2="331" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff3377"/><stop offset=".35" stop-color="#ea0079"/><stop offset="1" stop-color="#98005a"/></linearGradient>
+    <linearGradient id="p2" x1="0" y1="135" x2="0" y2="300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8f0057"/><stop offset=".75" stop-color="#f0007c"/><stop offset="1" stop-color="#ff3d86"/></linearGradient>
+    <linearGradient id="b1" x1="0" y1="80" x2="0" y2="320" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00aeef"/><stop offset=".28" stop-color="#4cc6ff"/><stop offset=".5" stop-color="#00aeef"/><stop offset="1" stop-color="#006f9e"/></linearGradient>
+    <linearGradient id="b2" x1="0" y1="115" x2="0" y2="290" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0077a8"/><stop offset=".4" stop-color="#0083b4"/><stop offset=".75" stop-color="#22b8fb"/><stop offset="1" stop-color="#4cc6ff"/></linearGradient>
+  </defs>
+  <path fill="url(#p1)" d="M272 183.6C262 150 234 103.2 186 103.2C142 103.2 115.7 130 115.7 168C115.7 240 180 292 267.8 330.7C232 296 179 240 179 189C179 160 193 146.4 214 146.4C238 146.4 259 163 272 183.6Z"/>
+  <path fill="url(#p2)" d="M228 148C200 128 156 132 156 175C156 240 215 290 267.8 330.7C232 296 179 240 179 189C179 160 193 146.4 214 146.4Q221 146.4 228 148Z"/>
+  <path fill="url(#b1)" d="M275 320.4C330 274 393 222 393 153.6C393 110 366 80.4 327 80.4C292 80.4 260.7 106 260.7 125C260.7 131 264 134 270 133.8C279 133.4 284 128.5 300 128.5C324 128.5 335 155 335 186C335 232 304 284 275 320.4Z"/>
+  <path fill="url(#b2)" d="M282 130.6C295 118 308 115.5 320 115.5C345 115.5 355 140 355 168C355 220 312 275 275 320.4C304 284 335 232 335 186C335 155 324 128.5 300 128.5Q290 128.5 282 130.6Z"/>
+  <path fill="none" stroke="#ea2a78" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="12" d="M197.5 230H215.4L219.3 211.4L225.4 251.8L232.5 187.5L242.5 265L248.6 227.1H256.4L260 214.3L263.2 230.7H269.6L275.4 216.8L277.5 227.1H281.4L283.9 230.7H326"/>
+</svg>

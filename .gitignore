@@ -1,0 +1,6 @@
+# material de trabalho: fica só no computador
+*.pdf
+guia-efeitos-e-design.md
+marca/*
+!marca/kennidi-anderson-monograma.svg
+.env*
