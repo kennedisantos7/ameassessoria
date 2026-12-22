@@ -124,7 +124,7 @@ if (!calm) {
 
   measurers.push(() => {
     if (calm) return;
-    const small = compact.matches, band = small ? 13 : clamp(innerWidth * .014, 14, 22);
+    const small = compact.matches, band = small ? 16 : clamp(innerWidth * .014, 14, 22);
     const items = [...track.children].filter(n => n !== svg && n !== intro), space = parseFloat(getComputedStyle(track).rowGap);
     $$('.tour-say', track).forEach(t => { t.style.margin = ''; });
     let d; knots = [];
@@ -134,12 +134,11 @@ if (!calm) {
       const R = 24, left = parseFloat(getComputedStyle(track).paddingLeft); let x = -band;
       items.forEach((n, i) => {
         if (n.matches('.tour-say')) { n.style.marginLeft = `${x + band / 2 + 26 - left}px`; return; }
-        // atravessa a tela no vão, bate no meio do caminho e desce por trás do cartão
-        const nx = n.matches('.over') ? n.offsetLeft + n.offsetWidth - 48 : n.offsetLeft + 38, dir = Math.sign(nx - x), cy = n.offsetTop - space / 2 + (i ? 0 : 14);
-        if (!i) { d = `M${x} ${cy}`; mark(cy - 60); }
-        else { d += `V${cy - R}`; mark(cy - 60); d += turn(x, cy, x + dir * R, cy); }
-        const a = i ? x + dir * R : x, b = nx - dir * R, w = Math.min(Math.abs(b - a) * .85, 130);
-        d += beat((a + b) / 2 - dir * w / 2, cy, dir * w, 50) + `L${b} ${cy}` + turn(nx, cy, nx, cy + R); mark(cy + 60); x = nx;
+        // no celular a linha é lisa: atravessa no vão e desce por trás do cartão
+        const nx = n.matches('.over') ? n.offsetLeft + n.offsetWidth - 48 : n.offsetLeft + 38, dir = Math.sign(nx - x), cy = n.offsetTop - space / 2;
+        if (!i) { d = `M${x} ${cy}`; mark(cy - 46); }
+        else { d += `V${cy - R}`; mark(cy - 46); d += turn(x, cy, x + dir * R, cy); }
+        d += `H${nx - dir * R}` + turn(nx, cy, nx, cy + R); mark(cy + 46); x = nx;
       });
       d += `V${track.offsetHeight + band}`; mark(track.offsetHeight); dist = 0;
     } else {

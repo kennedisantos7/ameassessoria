@@ -199,12 +199,12 @@ html:not(.js) .hero-end,html:not(.js) .tray{display:none}
   .sheet{height:auto;padding:14px 20px;gap:9px;border-radius:22px;font-size:1.08rem}
   .sheet li+li{padding-top:9px}
   .tour-pin{position:static;height:auto}
-  .tour-track{flex-direction:column;width:100%;height:auto;gap:150px;padding:88px var(--pad) 110px}
+  .tour-track{flex-direction:column;width:100%;height:auto;gap:92px;padding:88px var(--pad) 96px}
   .tour-intro{align-self:flex-start;width:100%}
   .stop,.stop.under{width:min(86%,440px);height:auto;margin:0}
   .stop.under{align-self:flex-end}
   .art,.under .art{flex:none;aspect-ratio:1.1}
-  .tour-say{width:auto;font-size:clamp(1.8rem,8vw,2.6rem);margin-block:-70px -30px}
+  .tour-say{width:auto;font-size:clamp(1.8rem,8vw,2.6rem);margin-block:-22px 0}
   .beats{padding:0 8px;height:230px}
   .beats button{font-size:0}.live{stroke-width:4}
   .strip-line{inset:0;height:100%}
