@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ameassessoria.179.198.98.168.sslip.io/sitemap.xml
