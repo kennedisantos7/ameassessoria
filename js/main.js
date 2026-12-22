@@ -228,9 +228,14 @@ if (!calm) {
     cur = i; tabs.forEach((b, j) => { b.setAttribute('aria-selected', i === j); b.tabIndex = i === j ? 0 : -1; });
     reads.forEach((r, j) => r.classList.toggle('on', i === j)); aim();
   };
+  // passa sozinho a cada 2 s enquanto a faixa está na tela; a escolha da pessoa encerra o giro
+  let timer = 0, chosen = calm;
+  const spin = on => { clearInterval(timer); timer = on && !chosen ? setInterval(() => { if (!document.hidden) pick((cur + 1) % tabs.length); }, 2000) : 0; };
+  const stop = () => { chosen = true; spin(false); };
+  new IntersectionObserver(([e]) => spin(e.isIntersecting), { threshold: .4 }).observe($('.strip'));
   tabs.forEach((b, i) => {
-    b.onclick = () => pick(i); b.onpointerenter = () => { hover = i; aim(); }; b.onpointerleave = () => { hover = -1; aim(); };
-    b.onkeydown = e => { const n = tabs.length, j = { ArrowRight: (i + 1) % n, ArrowLeft: (i - 1 + n) % n, Home: 0, End: n - 1 }[e.key]; if (j !== undefined) { e.preventDefault(); pick(j); tabs[j].focus(); } };
+    b.onclick = () => { stop(); pick(i); }; b.onpointerenter = () => { hover = i; aim(); }; b.onpointerleave = () => { hover = -1; aim(); };
+    b.onkeydown = e => { const n = tabs.length, j = { ArrowRight: (i + 1) % n, ArrowLeft: (i - 1 + n) % n, Home: 0, End: n - 1 }[e.key]; if (j !== undefined) { e.preventDefault(); stop(); pick(j); tabs[j].focus(); } };
   });
   measurers.push(() => { W = wrap.clientWidth; H = svg.clientHeight || wrap.clientHeight - 44; svg.setAttribute('viewBox', `0 0 ${W} ${H}`); draw(); });
   W = wrap.clientWidth; H = wrap.clientHeight - 44; pick(0);
